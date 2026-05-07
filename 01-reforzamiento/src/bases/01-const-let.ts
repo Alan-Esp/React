@@ -2,6 +2,7 @@ const firtName: string = 'Alan';
 const  lastName: string = 'Espinoza';
 let diceNumber: number = 5;
 
+
 //console.log(firtName, lastName);
 
 const containsLetterE = lastName.includes('E');
